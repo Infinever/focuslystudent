@@ -22,6 +22,7 @@ import { AgentCursorOverlay } from "@/components/AgentCursor";
 import { CelebrationLayer } from "@/components/app/Celebration";
 
 import { isPublicPath } from "@/lib/publicRoutes";
+import { initPosthog } from "@/lib/posthog";
 
 
 function NotFoundComponent() {
@@ -100,6 +101,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  useEffect(() => { initPosthog(); }, []);
   const path = useRouterState({ select: (r) => r.location.pathname });
   const publicPage = isPublicPath(path);
   return (
