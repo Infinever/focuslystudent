@@ -37,7 +37,7 @@ function BrandScene({ reduced }: { reduced: boolean }) {
         <motion.img src={cogniMark} alt="" aria-hidden className="cogni-hero-mark cogni-on-dark" style={reduced ? undefined : { scale, y: markY, opacity: markOpacity }} />
         <motion.div className="cogni-brand-copy" style={reduced ? undefined : { y: titleY, opacity: titleOpacity }}>
           <p className="mb-5 text-xs font-medium uppercase tracking-widest text-brand-ink/65">Part of the Cogni Suite</p>
-          <h1 className="cogni-brand-title">Cogni<br /><span className="text-brand-ink/65">For Students.</span></h1>
+          <h1 className="cogni-brand-title">Cogni{" "}<br /><span className="text-brand-ink/65">For Students.</span></h1>
           <p className="mx-auto mt-5 max-w-md text-base text-brand-ink/80 sm:text-lg">Think clearly. Study calmly.</p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <Button asChild size="lg" className="rounded-full bg-brand-ink text-brand-night hover:bg-brand-ink/90"><Link to="/signup">Start free <ArrowRight /></Link></Button>
