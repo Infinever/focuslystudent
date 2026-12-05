@@ -16,6 +16,9 @@ export function initPosthog() {
       api_host: POSTHOG_HOST,
       capture_pageview: "history_change",
       capture_pageleave: true,
+      autocapture: false,
+      disable_session_recording: true,
+      person_profiles: "identified_only",
     });
     posthog?.register({ app: APP_NAME });
   };
